@@ -7,59 +7,59 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
-| [1768-merge-strings-alternately](https://github.com/sillysillyman/ps/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [1768-merge-strings-alternately](https://github.com/sillysillyman/ps/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1768-merge-strings-alternately/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0021-merge-two-sorted-lists](https://github.com/sillysillyman/ps/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0021-merge-two-sorted-lists](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0021-merge-two-sorted-lists](https://github.com/sillysillyman/ps/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0021-merge-two-sorted-lists](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
-| [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/0724-find-pivot-index/) | Easy |
-| [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/0746-min-cost-climbing-stairs/) | Easy |
-| [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/1207-unique-number-of-occurrences/) | Easy |
-| [1732-find-the-highest-altitude](https://github.com/sillysillyman/ps/tree/main/1732-find-the-highest-altitude/) | Easy |
-| [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
+| [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0746-min-cost-climbing-stairs/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/0724-find-pivot-index/) | Easy |
-| [1732-find-the-highest-altitude](https://github.com/sillysillyman/ps/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/1207-unique-number-of-occurrences/) | Easy |
-| [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/0746-min-cost-climbing-stairs/) | Easy |
-| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0746-min-cost-climbing-stairs/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0577-employee-bonus](https://github.com/sillysillyman/ps/tree/main/0577-employee-bonus/) | Easy |
-| [0584-find-customer-referee](https://github.com/sillysillyman/ps/tree/main/0584-find-customer-referee/) | Easy |
-| [0595-big-countries](https://github.com/sillysillyman/ps/tree/main/0595-big-countries/) | Easy |
-| [1148-article-views-i](https://github.com/sillysillyman/ps/tree/main/1148-article-views-i/) | Easy |
-| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sillysillyman/ps/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
-| [1683-invalid-tweets](https://github.com/sillysillyman/ps/tree/main/1683-invalid-tweets/) | Easy |
-| [1757-recyclable-and-low-fat-products](https://github.com/sillysillyman/ps/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+| [0577-employee-bonus](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0577-employee-bonus/) | Easy |
+| [0584-find-customer-referee](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0584-find-customer-referee/) | Easy |
+| [0595-big-countries](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0595-big-countries/) | Easy |
+| [1148-article-views-i](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1148-article-views-i/) | Easy |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1683-invalid-tweets](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1683-invalid-tweets/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
