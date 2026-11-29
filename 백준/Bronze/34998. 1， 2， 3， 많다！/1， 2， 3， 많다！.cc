@@ -11,11 +11,11 @@ int main() {
     while (x--) {
       scanf(" %c %*c ", &c);
       if (c == '!') flag = 1;
-      else s += c - '0';
+      s += c - '0';
     }
     scanf("%c", &c);
     if (c == '!') flag = 1;
-    else s += c - '0';
+    s += c - '0';
     printf("%c\n", flag || s > 9 ? '!' : '0' + s);
   }
 }
