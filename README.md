@@ -42,6 +42,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0007-reverse-integer/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1137-n-th-tribonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
