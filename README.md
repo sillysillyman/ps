@@ -16,6 +16,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
+| [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -37,6 +38,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
 ## Math
@@ -63,4 +65,12 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
