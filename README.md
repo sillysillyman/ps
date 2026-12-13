@@ -26,6 +26,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
+| [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0746-min-cost-climbing-stairs/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
@@ -42,6 +43,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
+| [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
 ## Math
@@ -80,4 +82,12 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 <!---LeetCode Topics End-->
