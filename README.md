@@ -28,6 +28,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0746-min-cost-climbing-stairs/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
+| [1470-shuffle-the-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1470-shuffle-the-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1732-find-the-highest-altitude/) | Easy |
 | [1929-concatenation-of-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1929-concatenation-of-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/2215-find-the-difference-of-two-arrays/) | Easy |
