@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 56.8 MB (Beats 95.02%), 시간: 1 ms (Beats 97.20%), 언어: TypeScript
+메모리: 56.5 MB (Beats 98.13%), 시간: 1 ms (Beats 97.20%), 언어: TypeScript
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Hash Table, Sorting, Counting Sort
 
 ### 제출 일자
 
-2026년 12월 14일 03:13:10
+2026년 12월 14일 03:13:36
 
 > 출처: LeetCode, https://leetcode.com/
