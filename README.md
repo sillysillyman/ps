@@ -25,6 +25,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0485-max-consecutive-ones/) | Easy |
 | [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [0724-find-pivot-index](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0724-find-pivot-index/) | Easy |
@@ -44,6 +45,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/sillysillyman/ps/tree/main/LeetCode/Medium/0146-lru-cache/) | Medium |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0645-set-mismatch/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1207-unique-number-of-occurrences/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
