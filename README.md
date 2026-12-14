@@ -67,6 +67,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0175-combine-two-tables/) | Easy |
 | [0577-employee-bonus](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0595-big-countries/) | Easy |
