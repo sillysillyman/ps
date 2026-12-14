@@ -71,6 +71,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0181-employees-earning-more-than-their-managers](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0577-employee-bonus](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0584-find-customer-referee/) | Easy |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 | [0595-big-countries](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0595-big-countries/) | Easy |
 | [0620-not-boring-movies](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0620-not-boring-movies/) | Easy |
 | [1148-article-views-i](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1148-article-views-i/) | Easy |
