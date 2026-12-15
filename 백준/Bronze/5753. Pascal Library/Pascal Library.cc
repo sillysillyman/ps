@@ -10,8 +10,6 @@ int main() {
       for (int x, i = 0; i < N; i++)
         scanf("%d", &x), arr[i] &= x;
 
-    bool flag = 0;
-    for (int i = 0; i < N; i++) if (arr[i]) flag = 1;
-    puts(flag ? "yes" : "no");
+    puts(std::any_of(arr, arr + N, [](bool b) { return b; }) ? "yes" : "no");
   }
 }
