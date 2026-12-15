@@ -76,6 +76,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0596-classes-with-at-least-5-students](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0596-classes-with-at-least-5-students/) | Easy |
 | [0620-not-boring-movies](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/0620-not-boring-movies/) | Easy |
 | [1148-article-views-i](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1148-article-views-i/) | Easy |
+| [1193-monthly-transactions-i](https://github.com/sillysillyman/ps/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/sillysillyman/ps/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
