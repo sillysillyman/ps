@@ -1,12 +1,17 @@
-#include <cstdio>
+#include <iostream>
+
+using namespace std;
 
 int main() {
-  char c;
+  ios_base::sync_with_stdio(0);
+  cin.tie(0);
+
   int x = 0, y = 0;
-  while (scanf("%c", &c) == 1) {
-    if (c == 'S') x++;
-    else if (c == 'L') y++;
-  }
-  while (x--) printf("SciCom");
-  while (y--) printf("Love");
+  string s;
+
+  cin >> s;
+  for (char c : s)
+    x += c == 'S', y += c == 'L';
+  while (x--) cout << "SciCom";
+  while (y--) cout << "Love";
 }
